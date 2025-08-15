@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sevgiline Sor!</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ff99cc, #ffccff);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+        color: #333;
+        text-align: center;
+    }
+    h1 {
+        color: #fff;
+        text-shadow: 1px 1px 4px #0003;
+    }
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        max-width: 350px;
+    }
+    button {
+        background: #ff6699;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-top: 15px;
+    }
+    button:hover {
+        background: #e05588;
+    }
+</style>
+</head>
+<body>
+
+<h1>💖 Sevgiline Sor 💖</h1>
+<div class="card">
+    <p id="question">Butona basarak soru getir!</p>
+    <button onclick="newQuestion()">Yeni Soru</button>
+</div>
+
+<script>
+const questions = [
+    "Beni ilk gördüğünde ne hissettin?",
+    "Beni en çok ne zaman özledin?",
+    "Birlikte yapmayı en çok istediğin şey nedir?",
+    "Benden aldığın en güzel hediye neydi?",
+    "Beraber gitmek istediğin hayalindeki yer neresi?",
+    "İlk buluşmamızı nasıl hatırlıyorsun?",
+    "Bende en çok sevdiğin huyum nedir?",
+    "Birlikte izleyelim dediğin film hangisi?",
+    "En mutlu olduğun an hangisiydi?",
+    "Beni üç kelime ile nasıl tarif edersin?"
+];
+
+function newQuestion() {
+    const random = Math.floor(Math.random() * questions.length);
+    document.getElementById("question").innerText = questions[random];
+}
+</script>
+
+</body>
+</html>
